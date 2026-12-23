@@ -1,0 +1,6 @@
+[workspace]
+members = ["simple", "intermediate", "complex", "manifesto"]
+resolver = "2"
+
+[workspace.dependencies]
+tokio = { version = "=1.49.0", features = ["macros", "rt-multi-thread"] }

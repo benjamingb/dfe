@@ -1,0 +1,15 @@
+[package]
+name = "dfe-cart-manifesto"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+postgres = ["dep:sqlx"]
+
+[dependencies]
+sqlx = { version = "=0.8.6", features = ["runtime-tokio", "postgres"], optional = true }
+uuid = { version = "=1.17.0", features = ["v4"] }
+
+[dev-dependencies]
+tokio.workspace = true
